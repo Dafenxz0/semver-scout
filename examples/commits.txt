@@ -1,0 +1,4 @@
+feat: add JSON output
+fix: handle empty commit ranges
+docs: update release example
+refactor!: change report schema
