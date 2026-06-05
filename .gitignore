@@ -1,4 +1,4 @@
-semver-scout
-semver-scout.exe
+/semver-scout
+/semver-scout.exe
 dist/
 coverage.out
